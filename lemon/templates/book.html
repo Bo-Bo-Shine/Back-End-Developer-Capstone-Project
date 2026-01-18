@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Book a Reservation</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'styles.css' %}">
+</head>
+<body>
+    <h1>Book a Reservation</h1>
+    <form id="booking-form">
+        {{ form.as_p }}
+        <button type="submit">Submit</button>
+    </form>
+
+    <script src="{% static 'script.js' %}"></script>
+</body>
+</html>
